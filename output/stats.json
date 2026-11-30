@@ -5,11 +5,11 @@
   "https://raw.githubusercontent.com/aiboboxx/v2rayfree/main/v2": "ERR:HTTPError",
   "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/v2ray.txt": 383,
   "https://raw.githubusercontent.com/ripaojiedian/freenode/main/sub": 16,
-  "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub": 20
+  "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub": 11
  },
- "raw": 434,
- "unique": 434,
- "endpoints": 355,
- "alive_endpoints": 293,
- "kept": 346
+ "raw": 425,
+ "unique": 425,
+ "endpoints": 350,
+ "alive_endpoints": 285,
+ "kept": 335
 }
