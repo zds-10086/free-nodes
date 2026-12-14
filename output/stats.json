@@ -4,12 +4,12 @@
   "https://raw.githubusercontent.com/freefq/free/master/v2": 15,
   "https://raw.githubusercontent.com/aiboboxx/v2rayfree/main/v2": "ERR:HTTPError",
   "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/v2ray.txt": 365,
-  "https://raw.githubusercontent.com/ripaojiedian/freenode/main/sub": 13,
+  "https://raw.githubusercontent.com/ripaojiedian/freenode/main/sub": 15,
   "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub": 10
  },
- "raw": 403,
- "unique": 403,
- "endpoints": 330,
- "alive_endpoints": 263,
- "kept": 303
+ "raw": 405,
+ "unique": 405,
+ "endpoints": 345,
+ "alive_endpoints": 272,
+ "kept": 307
 }
