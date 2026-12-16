@@ -3,13 +3,13 @@
  "per_source": {
   "https://raw.githubusercontent.com/freefq/free/master/v2": 15,
   "https://raw.githubusercontent.com/aiboboxx/v2rayfree/main/v2": "ERR:HTTPError",
-  "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/v2ray.txt": 423,
+  "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/v2ray.txt": 417,
   "https://raw.githubusercontent.com/ripaojiedian/freenode/main/sub": 15,
-  "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub": 11
+  "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub": 13
  },
- "raw": 464,
- "unique": 464,
- "endpoints": 391,
- "alive_endpoints": 331,
- "kept": 382
+ "raw": 460,
+ "unique": 460,
+ "endpoints": 395,
+ "alive_endpoints": 342,
+ "kept": 384
 }
